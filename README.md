@@ -99,9 +99,9 @@ The Sample Entropy script uses embedding dimension m = 2 and a tolerance based o
 
 ### 5. Permutation Entropy
 
-![Permutation entropy](41105c8a-e7b7-44b8-8069-7ef97fa8dd96.png)
+![Hurst exponent analysis](41105c8a-e7b7-44b8-8069-7ef97fa8dd96.png)
 
-*Figure 11. Ordinal-pattern complexity diagnostic.*
+*Figure 11. Hurst-exponent and precipitation-memory diagnostic.*
 
 ![Additional permutation entropy output](f5dc9339-a675-4f48-b22e-f802e1b6dc3c.png)
 
@@ -111,13 +111,13 @@ The permutation entropy implementation uses an embedding dimension of three and 
 
 ### 6. Long-Range Dependence and Memory
 
-![Wavelet analysis](51a68513-8ab1-4ccc-a0b8-880815f7dc99.png)
+![Continuous wavelet power spectrum](51a68513-8ab1-4ccc-a0b8-880815f7dc99.png)
 
-*Figure 13. Continuous wavelet-related diagnostic.*
+*Figure 13. Continuous wavelet analysis of precipitation variability across time scales.*
 
-![Additional Hurst and memory output](6e1a8c7c-4fd7-4617-8c91-73cf47c3d7be.png)
+![Precipitation regime diagnostic](6e1a8c7c-4fd7-4617-8c91-73cf47c3d7be.png)
 
-*Figure 14. Supplementary memory or persistence diagnostic.*
+*Figure 14. Precipitation-regime diagnostic.*
 
 The Hurst analysis compares classical R/S estimates with DFA scaling estimates, including 120-month rolling windows. Agreement between methods can provide useful sensitivity evidence, but neither estimate alone proves a physical memory mechanism. Trends, seasonality, non-stationarity, and finite sample length can influence scaling estimates.
 
