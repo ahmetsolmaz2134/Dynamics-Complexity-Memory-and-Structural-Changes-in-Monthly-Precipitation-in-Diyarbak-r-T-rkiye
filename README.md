@@ -111,9 +111,9 @@ The permutation entropy implementation uses an embedding dimension of three and 
 
 ### 6. Long-Range Dependence and Memory
 
-![Hurst exponent analysis](51a68513-8ab1-4ccc-a0b8-880815f7dc99.png)
+![Wavelet analysis](51a68513-8ab1-4ccc-a0b8-880815f7dc99.png)
 
-*Figure 13. Long-range dependence diagnostic.*
+*Figure 13. Continuous wavelet-related diagnostic.*
 
 ![Additional Hurst and memory output](6e1a8c7c-4fd7-4617-8c91-73cf47c3d7be.png)
 
@@ -123,9 +123,9 @@ The Hurst analysis compares classical R/S estimates with DFA scaling estimates, 
 
 ### 7. Wavelet-Based Multi-Scale Variability
 
-![Continuous wavelet power spectrum](6bbea741-414e-4324-ae9b-b46b770bac69.png)
+![Bayesian change-point analysis](6bbea741-414e-4324-ae9b-b46b770bac69.png)
 
-*Figure 15. Wavelet-related diagnostic output.*
+*Figure 15. Bayesian change-point diagnostic.*
 
 The CWT script specifies monthly sampling (dt = 1/12), a period range from 1/6 to 8 years, and 100 simulations for significance calculations. The resulting spectrum is intended to identify time-localized variability at different scales. Interpretation should account for the cone of influence, edge effects, and the relatively small number of Monte Carlo simulations.
 
@@ -133,7 +133,7 @@ The CWT script specifies monthly sampling (dt = 1/12), a period range from 1/6 t
 
 ![Bayesian change-point analysis](7c34239e-8be0-4f77-94bc-f2f20aa6af44.png)
 
-*Figure 16. Structural or distributional diagnostic.*
+*Figure 16. Quantile-regression-related diagnostic.*
 
 The Bayesian change-point script applies the BCP model to annual precipitation totals and extracts posterior change probabilities. The quantile-regression script separately estimates annual precipitation trends at the 10th, 25th, 50th, 75th, and 90th quantiles. Their numerical outputs should be exported and reported before specific break years or quantile trends are claimed.
 
